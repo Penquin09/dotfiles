@@ -1,0 +1,17 @@
+/* Use @define-color instead of :root and --variable */
+@define-color background #0c1408;
+@define-color foreground #c2c4c1;
+@define-color cursor     #c2c4c1;
+
+/* Mapping the Pywal colors to the names Code 2 uses */
+@define-color color0 #0c1408;
+@define-color color1 #C3206A;
+@define-color color2 #7538AF;
+
+/* These are the specific names Code 2 is looking for */
+@define-color blue   #14949E; /* Code 2 uses @blue for highlights */
+@define-color red    #C3206A; /* Code 2 uses @red for close buttons */
+@define-color gray   #5f6b58; /* Code 2 uses @gray for widgets */
+@define-color select #7C8393;
+@define-color yellow #14949E;
+@define-color green  #7538AF;

@@ -1,0 +1,252 @@
+* {
+    outline: none;
+    font-family: "Segoe UI Variable Static Text";
+    font-size: 18px;
+    text-shadow: none;
+    color: #ffffff;
+    background-color: #3A3C35;
+    background: transparent;
+}
+
+.control-center {
+    background-color: alpha(#191A16, 1);
+    padding: 5px;
+    border-radius: 0px;
+  /*  border: 12px;
+    border-color:#3A3C35; */
+}
+
+.control-center .notification-row .notification-background {
+    border-radius: 0px;
+    margin-top: 5px;
+}
+
+.notification {
+    background-color: alpha(#8C8D81, 0.8);
+    box-shadow: 0px 0px 10px alpha(#8C8D81, 0.8);
+    border-radius: 0px
+}
+
+.notification > *:last-child > *  {
+    margin: 5px;
+}
+
+.summary { font-size: 1.1rem; }
+.time { font-size: 0.8rem; }
+.body { font-size: 1rem; }
+
+.notification-content {
+    padding: 15px 10px 15px 10px;
+}
+
+.notification-action > button {
+    padding: unset;
+    margin: unset;
+}
+.notification-action > label {
+    font-size: 1rem;
+    font-weight: normal;
+}
+
+.notification.critical {
+    background-color: alpha(#e64553, 0.8);
+    box-shadow: 0 0 5px 0 rgba(0, 0, 0, 0.65);
+}
+.notification.low,
+.notification.normal  {
+    background-color: alpha(#3A3C35, 1);
+    box-shadow: 0px 0px 10px alpha(#3A3C35, 1);
+}
+
+.close-button {
+    background-color: alpha(#AAABA0, 1);
+    box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.35);
+    box-shadow: 0px 0px 10px alpha(#AAABA0, 0.8);
+    border-radius: 0;
+    margin: 5px 5px;
+}
+.close-button:hover {
+    background-color: alpha(#C2C3B7, 1);
+    box-shadow: 0px 0px 10px alpha(#C2C3B7, 0.8);
+}
+
+.notification-group-header,
+.notification-group-icon {
+    font-size: 0.9rem;
+}
+
+.notification-group-collapse-button,
+.notification-group-close-all-button {
+    box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.35);
+    background-color: #AAABA0;
+    box-shadow: 0px 0px 10px alpha(#AAABA0, 0.8);
+    border-radius: 0px;
+    width: 15px;
+    height: 15px;
+}
+
+.notification-group-collapse-button:hover {
+    background-color: alpha(#C2C3B7, 1);
+}
+.notification-group-close-all-button:hover {
+    background-color: alpha(#C2C3B7, 1);
+}
+
+trough highlight {
+    background-color: #C2C3B7;
+    box-shadow: 0px 0px 10px alpha(#C2C3B7, 0.85);
+}
+scale trough {
+    margin: 0rem 0rem;
+    background-color: #3A3C35;
+    min-height: 10px;
+    min-width: 0px;
+    box-shadow: 0px 0px 10px alpha(#ffffff, 0.85);
+}
+tooltip {
+    background-color: #3A3C35;
+}
+.control-center slider {
+    background-color: alpha(#3A3C35, 0); 
+    min-width: 0.3px; 
+    border-radius: 10px;
+}
+.control-center trough {
+    background-color: transparent;
+}
+.widget-volume slider,
+.widget-backlight slider {
+    background-color: #ffffff; 
+    border-radius: 12px;
+    min-height: 20px;
+    min-width: 20px;
+    box-shadow: 0px 0px 10px alpha(#ffffff, 0.35);   
+}
+.widget-backlight trough {
+    background-color: #3A3C35; 
+    min-height: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px alpha(#3A3C35, 0.85);
+    margin: 0px 5px 0px 2px
+}
+.widget-volume trough {
+    background-color: #3A3C35; 
+    min-height: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px alpha(#3A3C35, 0.85);
+    margin: 0px 0px 0px 0px
+}
+
+
+/*** Widgets ***/
+/* Buttons widget */
+.widget-buttons-grid {
+    font-size: 1rem;
+    padding: 20px 21px 10px;
+    margin: unset;
+}
+.widget-buttons-grid > flowbox > flowboxchild > button {
+    background: #3A3C35;
+    box-shadow: 0px 0px 10px alpha(#3A3C35, 0.8);
+    border-radius: 12px;
+    min-width: 60px;
+    min-height: 30px;
+    padding: 6px;
+    margin: 20px 20px 0;
+    transition: background 0.4s ease;
+}
+.widget-buttons-grid > flowbox > flowboxchild > button.toggle:checked {
+    background: #aaaba0;
+    box-shadow: 0px 0px 10px alpha(#aaaba0, 0.8);
+}
+
+
+/* Mpris widget */
+@define-color mpris-album-art-overlay rgba(0, 0, 0, 0.55);
+@define-color mpris-button-hover rgba(0, 0, 0, 0.5);
+
+.widget-mpris .widget-mpris-player {
+    padding: 16px;
+    margin: 16px 20px;
+    background-color: @mpris-album-art-overlay;
+    border-radius: 12px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.65);
+}
+.widget-mpris .widget-mpris-player .widget-mpris-album-art {
+    border-radius: 12px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.65);
+}
+.widget-mpris .widget-mpris-player .widget-mpris-title {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin: 0px 8px 8px 8px;
+}
+.widget-mpris .widget-mpris-player .widget-mpris-subtitle {
+    font-size: 1rem;
+}
+.widget-mpris .widget-mpris-player > box > button:hover {
+    background-color: @mpris-button-hover;
+}
+.widget-mpris > box > button:hover {
+    background: alpha(@select, 0.6);
+}
+
+/* Volume widget */
+.widget-volume {
+    padding: 6.5px 5px 5px 5px;
+    margin: unset;
+    font-size: 1.3rem;
+}
+.widget-volume > box > button {
+    border: none;
+}
+.per-app-volume {
+    padding: 5px 0px 0px 18px;
+    margin: 0px 8px 0px 18px;
+}
+
+/* Backlight widget */
+.widget-backlight {
+    padding: 0 0 3px 16px;
+    margin: unset;
+    font-size: 1.8rem;
+}
+
+.widget-volume > box > label {
+    font-size: 1.3rem; 
+    margin-left: 0px;
+}
+
+.widget-backlight > box > label {
+    font-size: 1.8rem;
+    margin-right: 0px;
+}
+
+/* DND widget */
+.widget-dnd {
+    font-weight: bold;
+    margin: unset;
+    padding: 20px 15px 5px 15px;
+}
+.widget-dnd > switch {
+    font-size: initial;
+    border-radius: 100px;
+    background: #aaaba0;
+    border: none;
+    box-shadow: none;
+    padding: 3px;
+    box-shadow: 0px 0px 10px alpha(#aaaba0, 0.8);
+}
+.widget-dnd > switch:checked {
+    background: #3A3C35;
+    box-shadow: 0px 0px 10px alpha(#3A3C35, 0.8);
+}
+.widget-dnd > switch slider {
+    background: #ffffff;
+    border-radius: 12px;
+    min-width: 18px;
+    min-height: 18px;
+    box-shadow: 0px 0px 10px alpha(#ffffff, 0.35);
+}
+
+
